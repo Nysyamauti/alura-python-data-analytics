@@ -6,10 +6,10 @@ This repository catalogs the theorical learnings and practice projects acquired 
 ## 📌 Class schedule
 | Class | Description | Folder | Status |
 |---|---|---|
-| 01 | **Data Analysis Pandas** | []() | 🚧 in progress |
-| 02 | **Preparing and Cleaning Data** | []() | ⌛ not started |
-| 03 | **Data Visualization** | []() | ⌛ not started |
-| 04 | **Building a Dashboard with Streamlit** | []() | ⌛ not started |
+| 01 | **Data Analysis Pandas** | [01-pandas-data-analysis](./01-pandas-data-analysis/) | 🚧 in progress |
+| 02 | **Preparing and Cleaning Data** | [02-data-cleaning](./02-data-cleaning/) | ⌛ not started |
+| 03 | **Data Visualization** | [03-data-visualization](./03-data-visualization/) | ⌛ not started |
+| 04 | **Building a Dashboard with Streamlit** | [04-streamlit-dashboard](./04-streamlit-dashboard/) | ⌛ not started |
 
 ## 🛠️ Tech stack
 - Python

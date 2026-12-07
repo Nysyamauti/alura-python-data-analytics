@@ -12,6 +12,11 @@ This repository catalogs the theorical learnings and practice projects acquired 
 | 04 | **Building a Dashboard with Streamlit** | []() | ⌛ not started |
 
 ## 🛠️ Tech stack
+- Python
+- Pandas
+- Matplotlib
+- Streamlit
+- Jupyter
 
 ## 💡 Key learnings
 

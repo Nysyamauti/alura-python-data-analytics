@@ -4,7 +4,7 @@
 This repository catalogs the theorical learnings and practice projects acquired in the Alura free immersion on Python applied to Data Analysis.
 
 ## 📌 Class schedule
-| Class | Description | Notebook | Status |
+| Class | Description | Folder | Status |
 |---|---|---|
 | 01 | **Data Analysis Pandas** | []() | 🚧 in progress |
 | 02 | **Preparing and Cleaning Data** | []() | ⌛ not started |

@@ -5,7 +5,7 @@ This repository catalogs the theorical learnings and practice projects acquired 
 
 ## 📌 Class schedule
 | Class | Description | Folder | Status |
-|---|---|---|
+|---|---|---|---|
 | 01 | **Data Analysis Pandas** | [01-pandas-data-analysis](./01-pandas-data-analysis/) | 🚧 in progress |
 | 02 | **Preparing and Cleaning Data** | [02-data-cleaning](./02-data-cleaning/) | ⌛ not started |
 | 03 | **Data Visualization** | [03-data-visualization](./03-data-visualization/) | ⌛ not started |

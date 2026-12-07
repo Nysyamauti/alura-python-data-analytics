@@ -19,5 +19,6 @@ This repository catalogs the theorical learnings and practice projects acquired 
 - Jupyter
 
 ## 💡 Key learnings
+_To be filled as each class is completed._
 
 ## 📎 Resources

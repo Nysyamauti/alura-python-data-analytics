@@ -22,3 +22,4 @@ This repository catalogs the theorical learnings and practice projects acquired 
 _To be filled as each class is completed._
 
 ## 📎 Resources
+- [Alura Data Analytics Immersion on Github](https://github.com/guilhermeonrails/idcp-alura/blob/A7X3D9/aulas.ipynb)

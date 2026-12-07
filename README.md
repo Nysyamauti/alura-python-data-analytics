@@ -6,6 +6,10 @@ This repository catalogs the theorical learnings and practice projects acquired 
 ## 📌 Class schedule
 | Class | Description | Notebook | Status |
 |---|---|---|
+| 01 | **Data Analysis Pandas** | []() | 🚧 in progress |
+| 02 | **Preparing and Cleaning Data** | []() | ⌛ not started |
+| 03 | **Data Visualization** | []() | ⌛ not started |
+| 04 | **Building a Dashboard with Streamlit** | []() | ⌛ not started |
 
 ## 🛠️ Tech stack
 
